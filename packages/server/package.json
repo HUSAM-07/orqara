@@ -102,7 +102,7 @@
     "strip-ansi": "^7.1.2",
     "tree-kill": "^1.2.2",
     "which": "^5.0.0",
-    "ws": "^8.14.2",
+    "ws": "^8.23.1",
     "zod": "^4.4.3"
   },
   "devDependencies": {
